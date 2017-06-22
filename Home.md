@@ -11,11 +11,14 @@ Welcome to the kafka-socketio-nodejs wiki!
 * See this tutorial: https://dzone.com/articles/running-apache-kafka-on-windows-os
 
 ### Concepts initial
-* **zookeeper ** - 
-* **kafka **- is a distributed streaming platform good to use pub/sub to streams records similar to message queue or similar messaging system, build real time streaming applications that transform or react to the streams of data.
+* **zookeeper** - 
+* **kafka** - is a distributed streaming platform good to use pub/sub to streams records similar to message queue or similar messaging system, build real time streaming applications that transform or react to the streams of data.
 _see more_ : [http://kafka.apache.org/documentation/#gettingStarted](http://kafka.apache.org/documentation/#gettingStarted)
-* **producer** - is a 
-* **consumer** - 
-* **topic** - 
+* **producer** - allows an application publish a stream of records
+* **consumer** - allows an application to subscribe to one or more topics and process the stream of records produced to them
+* **topic** - is a category or feed name which records are published.
+
+* In resume - producers(write) and consumer(reads)
+* See more about kafka [http://kafka.apache.org/intro](http://kafka.apache.org/intro)
 
 ### 
