@@ -2,7 +2,10 @@ Welcome to the kafka-socketio-nodejs wiki!
 
 ### Requirements to run the project in local
 * install zookeeper (version used: zookeeper-3.4.8)
+[http://apache.mirrors.hoobly.com/zookeeper/zookeeper-3.4.8/](http://apache.mirrors.hoobly.com/zookeeper/zookeeper-3.4.8/)
+
 * install kafka (version used: kafka_2.11-0.10.2.1)
+[https://www.apache.org/dyn/closer.cgi?path=/kafka/0.10.2.1/kafka_2.10-0.10.2.1.tgz](https://www.apache.org/dyn/closer.cgi?path=/kafka/0.10.2.1/kafka_2.10-0.10.2.1.tgz)
 
 ### Setting up zookeeper
 * See this tutorial: https://dzone.com/articles/running-apache-kafka-on-windows-os
