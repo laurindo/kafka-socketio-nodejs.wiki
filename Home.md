@@ -42,6 +42,7 @@ npm run dev
 
 ### Testing communication between kafka -> socket.io -> frontend
 ``
+
 POST
 
 http://localhost:3000/api/kafka/send?topic=socketTopicTest
@@ -50,6 +51,7 @@ Body JSON
 {
 "type": "TASK"
 }
+
 ``
 
 
