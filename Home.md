@@ -27,6 +27,7 @@ _see more_ : [http://kafka.apache.org/documentation/#gettingStarted](http://kafk
 
 * In resume - producers(write) and consumer(reads)
 * See more about kafka [http://kafka.apache.org/intro](http://kafka.apache.org/intro)
+* Our ptoject on nodej use kafka-node [https://www.npmjs.com/package/kafka-node](https://www.npmjs.com/package/kafka-node)
 
 ### Getting Started our backend
 
